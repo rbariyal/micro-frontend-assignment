@@ -1,0 +1,85 @@
+
+.host-container {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f9fafc;
+  color: #333;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.host-header {
+  background: #0078d4;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.host-header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.host-header p {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.design-system {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.design-system h2 {
+  margin-top: 0;
+}
+
+.tabs-section {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 0;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 2px solid #ddd;
+  background: #f3f3f3;
+}
+
+.tab {
+  flex: 1;
+  padding: 12px 0;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.tab:hover {
+  background: #e7e7e7;
+}
+
+.tab.active {
+  background: white;
+  color: #0078d4;
+  border-bottom: 3px solid #0078d4;
+  font-weight: bold;
+}
+
+.tab-content {
+  padding: 20px;
+  min-height: 400px;
+}
+
+.loading {
+  text-align: center;
+  font-style: italic;
+  color: #666;
+}
